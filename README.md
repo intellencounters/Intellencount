@@ -72,7 +72,7 @@ python3 -m http.server 8000
 3. On GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a
    branch**, pick `main` / `/ (root)`, save.
 4. The site goes live at
-   **https://intellencounters.github.io/intellectual-encounters-library/**
+   **(https://intellencounters.github.io/Intellencount/)**
    in a minute or two. Drop that link in the WhatsApp group.
 
 No git on your machine? Easiest alternative: on the new repo page choose
