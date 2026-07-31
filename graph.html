@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>The Constellation · Intellectual Encounters</title>
+<meta name="description" content="An interactive three-dimensional map of the Intellectual Encounters library — ten books, sixty chapters, and the themes that run between them.">
+<link rel="stylesheet" href="styles.css">
+<style>
+  html, body { height: 100%; overflow: hidden; }
+  body { background: #07070c; color: #ece7de; }
+
+  #stage { position: fixed; inset: 0; display: block; touch-action: none; cursor: grab; }
+  #stage.dragging { cursor: grabbing; }
+
+  /* ---- chrome ---- */
+  .g-top {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: .75rem clamp(.8rem, 3vw, 1.5rem);
+    background: linear-gradient(to bottom, rgba(7,7,12,.92), rgba(7,7,12,0));
+    font-family: var(--sans);
+    pointer-events: none;
+  }
+  .g-top > * { pointer-events: auto; }
+  .g-back {
+    display: inline-flex; align-items: center; gap: .5rem;
+    color: #ece7de; text-decoration: none; font-size: .88rem;
+    padding: .45rem .8rem; border: 1px solid rgba(236,231,222,.22);
+    border-radius: 999px; background: rgba(12,12,20,.6);
+    backdrop-filter: blur(6px); transition: border-color .15s, background .15s;
+  }
+  .g-back:hover { border-color: rgba(236,231,222,.55); background: rgba(20,20,32,.8); }
+  .g-title { text-align: right; line-height: 1.15; }
+  .g-title strong { display: block; font-size: .95rem; letter-spacing: .02em; font-weight: 600; }
+  .g-title span { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: #8d8579; }
+
+  /* ---- controls ---- */
+  .g-controls {
+    position: fixed; z-index: 10; left: 50%; transform: translateX(-50%);
+    bottom: clamp(.7rem, 2.5vw, 1.4rem);
+    display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; justify-content: center;
+    padding: .5rem .6rem; border-radius: 999px;
+    background: rgba(12,12,20,.72); border: 1px solid rgba(236,231,222,.14);
+    backdrop-filter: blur(10px); font-family: var(--sans); font-size: .8rem;
+    max-width: calc(100vw - 1.4rem);
+  }
+  .g-controls button, .g-controls label {
+    display: inline-flex; align-items: center; gap: .38rem;
+    padding: .4rem .7rem; border-radius: 999px; cursor: pointer;
+    border: 1px solid transparent; background: none; color: #b9b2a6;
+    font: inherit; white-space: nowrap; transition: color .15s, background .15s, border-color .15s;
+  }
+  .g-controls button:hover, .g-controls label:hover { color: #ece7de; background: rgba(236,231,222,.08); }
+  .g-controls button.on, .g-controls label.on { color: #07070c; background: #d8d2c4; border-color: #d8d2c4; }
+  .g-controls .sep { width: 1px; height: 1.3rem; background: rgba(236,231,222,.16); margin: 0 .15rem; }
+  .g-controls input[type=checkbox] { position: absolute; opacity: 0; pointer-events: none; }
+  .dot { width: .5rem; height: .5rem; border-radius: 50%; flex: none; }
+
+  #search {
+    background: rgba(236,231,222,.07); border: 1px solid rgba(236,231,222,.18);
+    color: #ece7de; border-radius: 999px; padding: .42rem .8rem; font: inherit;
+    width: 8.5rem; outline: none; transition: width .2s, border-color .15s;
+  }
+  #search:focus { width: 12rem; border-color: rgba(236,231,222,.5); }
+  #search::placeholder { color: #7d766b; }
+
+  /* ---- detail panel ---- */
+  #panel {
+    position: fixed; z-index: 12; right: 0; top: 0; bottom: 0;
+    width: min(24rem, 92vw); padding: 4.2rem 1.5rem 1.5rem;
+    background: rgba(10,10,17,.93); backdrop-filter: blur(14px);
+    border-left: 1px solid rgba(236,231,222,.14);
+    transform: translateX(101%); transition: transform .3s cubic-bezier(.22,.61,.36,1);
+    overflow-y: auto; font-family: var(--sans);
+  }
+  #panel.open { transform: none; }
+  @media (max-width: 34rem) {
+    #panel { top: auto; height: min(64vh, 30rem); width: 100%; border-left: none;
+             border-top: 1px solid rgba(236,231,222,.14); padding-top: 1.2rem;
+             transform: translateY(101%); border-radius: 16px 16px 0 0; }
+    #panel.open { transform: none; }
+  }
+  #panel .kind { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; color: #8d8579; }
+  #panel h2 { font-family: var(--serif); font-size: 1.4rem; line-height: 1.2; margin: .5rem 0 .3rem; color: #f4efe6; }
+  #panel .subject { font-size: .8rem; color: #a9a294; margin-bottom: .9rem; }
+  #panel p.desc { font-size: .92rem; line-height: 1.6; color: #c6bfb2; }
+  #panel .go {
+    display: inline-flex; align-items: center; gap: .45rem; margin-top: 1.1rem;
+    padding: .6rem 1rem; border-radius: 8px; text-decoration: none;
+    background: #d8d2c4; color: #12121a; font-weight: 600; font-size: .88rem;
+  }
+  #panel .go:hover { background: #fff; }
+  #panel h3 { font-size: .7rem; letter-spacing: .14em; text-transform: uppercase;
+              color: #8d8579; margin: 1.6rem 0 .6rem; font-weight: 600; }
+  #panel ul { list-style: none; padding: 0; margin: 0; }
+  #panel ul li { margin: 0 0 .35rem; }
+  #panel ul a {
+    display: flex; align-items: center; gap: .55rem; padding: .5rem .6rem;
+    border-radius: 7px; color: #d5cec1; text-decoration: none; font-size: .88rem;
+    border: 1px solid rgba(236,231,222,.1); transition: background .14s, border-color .14s;
+  }
+  #panel ul a:hover { background: rgba(236,231,222,.08); border-color: rgba(236,231,222,.3); }
+  #panel .close {
+    position: absolute; top: .9rem; right: 1rem; width: 2rem; height: 2rem;
+    border-radius: 50%; border: 1px solid rgba(236,231,222,.22);
+    background: none; color: #ece7de; cursor: pointer; font-size: 1rem; line-height: 1;
+  }
+  #panel .close:hover { border-color: #ece7de; }
+
+  /* ---- tooltip + hint ---- */
+  #tip {
+    position: fixed; z-index: 11; pointer-events: none; opacity: 0;
+    transform: translate(-50%, -140%); transition: opacity .12s;
+    background: rgba(8,8,14,.92); border: 1px solid rgba(236,231,222,.2);
+    padding: .35rem .6rem; border-radius: 6px; font-family: var(--sans);
+    font-size: .78rem; white-space: nowrap; max-width: 70vw; overflow: hidden; text-overflow: ellipsis;
+  }
+  #tip.show { opacity: 1; }
+  #hint {
+    position: fixed; z-index: 9; left: 50%; bottom: 4.6rem; transform: translateX(-50%);
+    font-family: var(--sans); font-size: .82rem; color: #6f6963; text-align: center;
+    transition: opacity .5s; pointer-events: none; line-height: 1.7;
+  }
+  #hint.hide { opacity: 0; }
+  .a11y-list { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+  /* ---- narrow screens ---- */
+  @media (max-width: 620px) {
+    .g-top { padding: .55rem .7rem; }
+    .g-back { font-size: .8rem; padding: .38rem .7rem; }
+    .g-title strong { font-size: .82rem; }
+    .g-title span { font-size: .58rem; letter-spacing: .1em; }
+    .g-controls {
+      gap: .15rem; padding: .35rem .4rem; font-size: .74rem;
+      flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      max-width: calc(100vw - .8rem); bottom: .6rem;
+      scrollbar-width: none;
+    }
+    .g-controls::-webkit-scrollbar { display: none; }
+    .g-controls button, .g-controls label { padding: .34rem .55rem; }
+    .g-controls .sep { margin: 0 .05rem; }
+    #search { width: 5.2rem; padding: .34rem .6rem; }
+    #search:focus { width: 7.5rem; }
+    #hint { bottom: 3.4rem; font-size: .74rem; }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="stage"></canvas>
+
+<div class="g-top">
+  <a class="g-back" href="./">← Library</a>
+  <div class="g-title">
+    <strong>The Constellation</strong>
+    <span id="counts">loading…</span>
+  </div>
+</div>
+
+<div id="tip"></div>
+<div id="hint">Drag to turn · scroll to zoom · click a node</div>
+
+<div class="g-controls">
+  <input id="search" type="search" placeholder="Find…" aria-label="Search the constellation" autocomplete="off">
+  <span class="sep"></span>
+  <label id="t-chapters" class="on"><input type="checkbox" checked><span class="dot" style="background:#8d8579"></span>Chapters</label>
+  <label id="t-themes" class="on"><input type="checkbox" checked><span class="dot" style="background:#d8d2c4"></span>Themes</label>
+  <span class="sep"></span>
+  <button id="t-spin" class="on" title="Pause or resume rotation">◐ Spin</button>
+  <button id="t-reset" title="Reset the view">⟲ Reset</button>
+</div>
+
+<aside id="panel" aria-live="polite">
+  <button class="close" id="panel-close" aria-label="Close details">✕</button>
+  <div id="panel-body"></div>
+</aside>
+
+<!-- Crawlable / screen-reader fallback so the map is never the only way in. -->
+<nav class="a11y-list" id="fallback" aria-label="All books and chapters"></nav>
+
+<script src="graph.js"></script>
+</body>
+</html>

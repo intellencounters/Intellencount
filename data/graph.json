@@ -1,0 +1,1757 @@
+{
+  "generated": "run tools/build-graph.js to regenerate",
+  "counts": {
+    "books": 10,
+    "chapters": 60,
+    "themes": 14,
+    "links": 117
+  },
+  "nodes": [
+    {
+      "id": "book:philosophy",
+      "type": "book",
+      "label": "Philosophy",
+      "title": "The Examined Life Abroad: Thinking Clearly About Choices That Are Actually Yours",
+      "subject": "Philosophy · Reasoning & the good life",
+      "description": "A short primer on thinking for yourself when family, tradition, and social expectation all push at once — what an argument is, how to tell custom from justification, and how to reason about the choices that shape a life.",
+      "color": "#c9a227",
+      "href": "#/book/philosophy",
+      "order": 1,
+      "chapters": 6
+    },
+    {
+      "id": "ch:philosophy:ch1",
+      "type": "chapter",
+      "label": "What Philosophy Is For",
+      "title": "1. What Philosophy Is For",
+      "book": "Philosophy",
+      "color": "#c9a227",
+      "href": "#/book/philosophy/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:philosophy:ch2",
+      "type": "chapter",
+      "label": "What Do You Owe, and to Whom?",
+      "title": "2. What Do You Owe, and to Whom?",
+      "book": "Philosophy",
+      "color": "#c9a227",
+      "href": "#/book/philosophy/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:philosophy:ch3",
+      "type": "chapter",
+      "label": "The Good Life, and Whether Your Choices Are Yours",
+      "title": "3. The Good Life, and Whether Your Choices Are Yours",
+      "book": "Philosophy",
+      "color": "#c9a227",
+      "href": "#/book/philosophy/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:philosophy:ch4",
+      "type": "chapter",
+      "label": "How Do You Know? Belief, Evidence, and Intellectual Humility",
+      "title": "4. How Do You Know? Belief, Evidence, and Intellectual Humility",
+      "book": "Philosophy",
+      "color": "#c9a227",
+      "href": "#/book/philosophy/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:philosophy:ch5",
+      "type": "chapter",
+      "label": "Arguing Well: Logic and Its Abuses",
+      "title": "5. Arguing Well: Logic and Its Abuses",
+      "book": "Philosophy",
+      "color": "#c9a227",
+      "href": "#/book/philosophy/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:philosophy:ch6",
+      "type": "chapter",
+      "label": "Death, Time, and the Shape of a Life",
+      "title": "6. Death, Time, and the Shape of a Life",
+      "book": "Philosophy",
+      "color": "#c9a227",
+      "href": "#/book/philosophy/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:psychology",
+      "type": "book",
+      "label": "Psychology",
+      "title": "The Mind Under Pressure: Emotion, Motivation, and Self When You Work and Study",
+      "subject": "Psychology · Emotion, stress & identity",
+      "description": "How your own mind actually works under load — stress and emotion, why motivation fails and habits stick, and how identity and attachment shape your relationships — written for people running on too little sleep.",
+      "color": "#e0674f",
+      "href": "#/book/psychology",
+      "order": 2,
+      "chapters": 6
+    },
+    {
+      "id": "ch:psychology:ch1",
+      "type": "chapter",
+      "label": "The Nervous System You Commute With",
+      "title": "1. The Nervous System You Commute With",
+      "book": "Psychology",
+      "color": "#e0674f",
+      "href": "#/book/psychology/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:psychology:ch2",
+      "type": "chapter",
+      "label": "Why Motivation Fails and Habits Save You",
+      "title": "2. Why Motivation Fails and Habits Save You",
+      "book": "Psychology",
+      "color": "#e0674f",
+      "href": "#/book/psychology/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:psychology:ch3",
+      "type": "chapter",
+      "label": "Who You Are When No One's Watching",
+      "title": "3. Who You Are When No One's Watching",
+      "book": "Psychology",
+      "color": "#e0674f",
+      "href": "#/book/psychology/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:psychology:ch4",
+      "type": "chapter",
+      "label": "Working With Feeling: Emotion as Information",
+      "title": "4. Working With Feeling: Emotion as Information",
+      "book": "Psychology",
+      "color": "#e0674f",
+      "href": "#/book/psychology/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:psychology:ch5",
+      "type": "chapter",
+      "label": "Two People, One Conversation: The Psychology of Close Relationships",
+      "title": "5. Two People, One Conversation: The Psychology of Close Relationships",
+      "book": "Psychology",
+      "color": "#e0674f",
+      "href": "#/book/psychology/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:psychology:ch6",
+      "type": "chapter",
+      "label": "Can People Change? Growth Without Self-Help Myths",
+      "title": "6. Can People Change? Growth Without Self-Help Myths",
+      "book": "Psychology",
+      "color": "#e0674f",
+      "href": "#/book/psychology/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:sociology",
+      "type": "book",
+      "label": "Sociology",
+      "title": "The Weight of Expectation: A Sociology of Family, Success, and Belonging",
+      "subject": "Sociology · Family, migration & belonging",
+      "description": "Why social expectation feels so heavy, and where it actually comes from — norms and roles, the socially built idea of \"success,\" how family and gender scripts form, and what it means to belong when you live between two societies.",
+      "color": "#4f9ee0",
+      "href": "#/book/sociology",
+      "order": 3,
+      "chapters": 6
+    },
+    {
+      "id": "ch:sociology:ch1",
+      "type": "chapter",
+      "label": "The Invisible Rules",
+      "title": "1. The Invisible Rules",
+      "book": "Sociology",
+      "color": "#4f9ee0",
+      "href": "#/book/sociology/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:sociology:ch2",
+      "type": "chapter",
+      "label": "Family, Gender, and the Scripts We Inherit",
+      "title": "2. Family, Gender, and the Scripts We Inherit",
+      "book": "Sociology",
+      "color": "#4f9ee0",
+      "href": "#/book/sociology/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:sociology:ch3",
+      "type": "chapter",
+      "label": "Belonging in the In-Between",
+      "title": "3. Belonging in the In-Between",
+      "book": "Sociology",
+      "color": "#4f9ee0",
+      "href": "#/book/sociology/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:sociology:ch4",
+      "type": "chapter",
+      "label": "The Dignity of Work: Class, Status, and the Shift-Work Self",
+      "title": "4. The Dignity of Work: Class, Status, and the Shift-Work Self",
+      "book": "Sociology",
+      "color": "#4f9ee0",
+      "href": "#/book/sociology/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:sociology:ch5",
+      "type": "chapter",
+      "label": "The Strength of Your Ties: Networks, Capital, and Community",
+      "title": "5. The Strength of Your Ties: Networks, Capital, and Community",
+      "book": "Sociology",
+      "color": "#4f9ee0",
+      "href": "#/book/sociology/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:sociology:ch6",
+      "type": "chapter",
+      "label": "How Norms Die: Social Change and the Generations",
+      "title": "6. How Norms Die: Social Change and the Generations",
+      "book": "Sociology",
+      "color": "#4f9ee0",
+      "href": "#/book/sociology/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:anthropology",
+      "type": "book",
+      "label": "Anthropology",
+      "title": "Between Two Cultures: Reading Germany and India Without Judging Either",
+      "subject": "Anthropology · Culture & cross-cultural life",
+      "description": "A field guide to the culture gap you live inside — what \"culture\" even is, why Germans and Indians encode time, hierarchy, directness and respect so differently, and how to build a hybrid identity without betraying either side.",
+      "color": "#57b894",
+      "href": "#/book/anthropology",
+      "order": 4,
+      "chapters": 6
+    },
+    {
+      "id": "ch:anthropology:ch1",
+      "type": "chapter",
+      "label": "What Culture Actually Is",
+      "title": "1. What Culture Actually Is",
+      "book": "Anthropology",
+      "color": "#57b894",
+      "href": "#/book/anthropology/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:anthropology:ch2",
+      "type": "chapter",
+      "label": "Reading the Codes",
+      "title": "2. Reading the Codes",
+      "book": "Anthropology",
+      "color": "#57b894",
+      "href": "#/book/anthropology/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:anthropology:ch3",
+      "type": "chapter",
+      "label": "Culture Shock and the Hybrid Self",
+      "title": "3. Culture Shock and the Hybrid Self",
+      "book": "Anthropology",
+      "color": "#57b894",
+      "href": "#/book/anthropology/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:anthropology:ch4",
+      "type": "chapter",
+      "label": "Why Rituals Work: Festival, Ceremony, and a Diwali Far From Home",
+      "title": "4. Why Rituals Work: Festival, Ceremony, and a Diwali Far From Home",
+      "book": "Anthropology",
+      "color": "#57b894",
+      "href": "#/book/anthropology/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:anthropology:ch5",
+      "type": "chapter",
+      "label": "Living in Two Languages: Meaning, Untranslatables, and the Multilingual Self",
+      "title": "5. Living in Two Languages: Meaning, Untranslatables, and the Multilingual Self",
+      "book": "Anthropology",
+      "color": "#57b894",
+      "href": "#/book/anthropology/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:anthropology:ch6",
+      "type": "chapter",
+      "label": "The Meal and the Gift: Food, Hospitality, and Exchange",
+      "title": "6. The Meal and the Gift: Food, Hospitality, and Exchange",
+      "book": "Anthropology",
+      "color": "#57b894",
+      "href": "#/book/anthropology/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:economics",
+      "type": "book",
+      "label": "Economics",
+      "title": "Money, Time, and the Good-Enough Life: Economics for People Who Work and Study",
+      "subject": "Economics · Scarcity, choice & personal finance",
+      "description": "The economic ideas that quietly run your week — scarcity and opportunity cost, the biases that wreck money decisions, and the foundations of saving, debt and sending money home — for people earning modest wages and building a future.",
+      "color": "#b0703c",
+      "href": "#/book/economics",
+      "order": 5,
+      "chapters": 6
+    },
+    {
+      "id": "ch:economics:ch1",
+      "type": "chapter",
+      "label": "Scarcity Is the Whole Game",
+      "title": "1. Scarcity Is the Whole Game",
+      "book": "Economics",
+      "color": "#b0703c",
+      "href": "#/book/economics/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:economics:ch2",
+      "type": "chapter",
+      "label": "The Mind Is a Bad Accountant",
+      "title": "2. The Mind Is a Bad Accountant",
+      "book": "Economics",
+      "color": "#b0703c",
+      "href": "#/book/economics/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:economics:ch3",
+      "type": "chapter",
+      "label": "Foundations, Not Advice",
+      "title": "3. Foundations, Not Advice",
+      "book": "Economics",
+      "color": "#b0703c",
+      "href": "#/book/economics/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:economics:ch4",
+      "type": "chapter",
+      "label": "What a Wage Is: Labour Markets, Credentials, and Bargaining Power",
+      "title": "4. What a Wage Is: Labour Markets, Credentials, and Bargaining Power",
+      "book": "Economics",
+      "color": "#b0703c",
+      "href": "#/book/economics/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:economics:ch5",
+      "type": "chapter",
+      "label": "Why Nations Differ: Institutions, Development, and the Economics of Moving",
+      "title": "5. Why Nations Differ: Institutions, Development, and the Economics of Moving",
+      "book": "Economics",
+      "color": "#b0703c",
+      "href": "#/book/economics/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:economics:ch6",
+      "type": "chapter",
+      "label": "Risk, Time, and the Long Game",
+      "title": "6. Risk, Time, and the Long Game",
+      "book": "Economics",
+      "color": "#b0703c",
+      "href": "#/book/economics/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:politics",
+      "type": "book",
+      "label": "Politics & Law",
+      "title": "The Rules of the Ground You Stand On: Power, Rights, and the Systems Around You",
+      "subject": "Political science & law · Power & rights",
+      "description": "A primer on the systems that decide so much of your daily life — what power and legitimacy are, where rights come from and what they actually do, and what it means to have a voice as a newcomer in a democracy.",
+      "color": "#8d7ae0",
+      "href": "#/book/politics",
+      "order": 6,
+      "chapters": 6
+    },
+    {
+      "id": "ch:politics:ch1",
+      "type": "chapter",
+      "label": "What Power Is",
+      "title": "1. What Power Is",
+      "book": "Politics & Law",
+      "color": "#8d7ae0",
+      "href": "#/book/politics/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:politics:ch2",
+      "type": "chapter",
+      "label": "Rights, and What They Can and Cannot Do",
+      "title": "2. Rights, and What They Can and Cannot Do",
+      "book": "Politics & Law",
+      "color": "#8d7ae0",
+      "href": "#/book/politics/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:politics:ch3",
+      "type": "chapter",
+      "label": "Having a Voice From the Margins",
+      "title": "3. Having a Voice From the Margins",
+      "book": "Politics & Law",
+      "color": "#8d7ae0",
+      "href": "#/book/politics/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:politics:ch4",
+      "type": "chapter",
+      "label": "The Machinery: How Institutions Shape an Ordinary Tuesday",
+      "title": "4. The Machinery: How Institutions Shape an Ordinary Tuesday",
+      "book": "Politics & Law",
+      "color": "#8d7ae0",
+      "href": "#/book/politics/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:politics:ch5",
+      "type": "chapter",
+      "label": "Who Told You That? Media, Information, and the Attentive Citizen",
+      "title": "5. Who Told You That? Media, Information, and the Attentive Citizen",
+      "book": "Politics & Law",
+      "color": "#8d7ae0",
+      "href": "#/book/politics/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:politics:ch6",
+      "type": "chapter",
+      "label": "What Would Be Fair? Justice Between People and Peoples",
+      "title": "6. What Would Be Fair? Justice Between People and Peoples",
+      "book": "Politics & Law",
+      "color": "#8d7ae0",
+      "href": "#/book/politics/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:history",
+      "type": "book",
+      "label": "History",
+      "title": "The Long View: How We Got Here, and Why It Sets You Free",
+      "subject": "History · How we got here",
+      "description": "Thinking historically as a way to loosen the grip of the present — how historians actually know things, how the modern world of clocks, careers and the individual was made, and how migration is not the exception but the oldest human story.",
+      "color": "#c1596f",
+      "href": "#/book/history",
+      "order": 7,
+      "chapters": 6
+    },
+    {
+      "id": "ch:history:ch1",
+      "type": "chapter",
+      "label": "How We Know What Happened",
+      "title": "1. How We Know What Happened",
+      "book": "History",
+      "color": "#c1596f",
+      "href": "#/book/history/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:history:ch2",
+      "type": "chapter",
+      "label": "How the Modern Self Was Built",
+      "title": "2. How the Modern Self Was Built",
+      "book": "History",
+      "color": "#c1596f",
+      "href": "#/book/history/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:history:ch3",
+      "type": "chapter",
+      "label": "A Species That Moves",
+      "title": "3. A Species That Moves",
+      "book": "History",
+      "color": "#c1596f",
+      "href": "#/book/history/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:history:ch4",
+      "type": "chapter",
+      "label": "Entangled: India and Germany in Each Other's Histories",
+      "title": "4. Entangled: India and Germany in Each Other's Histories",
+      "book": "History",
+      "color": "#c1596f",
+      "href": "#/book/history/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:history:ch5",
+      "type": "chapter",
+      "label": "A Day's Work: A History of Labour and the Everyday",
+      "title": "5. A Day's Work: A History of Labour and the Everyday",
+      "book": "History",
+      "color": "#c1596f",
+      "href": "#/book/history/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:history:ch6",
+      "type": "chapter",
+      "label": "What We Choose to Remember: Memory, Identity, and the Uses of the Past",
+      "title": "6. What We Choose to Remember: Memory, Identity, and the Uses of the Past",
+      "book": "History",
+      "color": "#c1596f",
+      "href": "#/book/history/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:ai",
+      "type": "book",
+      "label": "AI & Machine Learning",
+      "title": "Thinking Machines, Thinking Humans: A Primer on AI for People Who Will Build With It",
+      "subject": "AI & machine learning · A primer for builders",
+      "description": "What machine learning actually is beneath the hype — how learning-from-data really works, what these systems genuinely cannot do, and the human questions (work, bias, meaning, responsibility) that matter most for the people who will build and use them.",
+      "color": "#3fb6c4",
+      "href": "#/book/ai",
+      "order": 8,
+      "chapters": 6
+    },
+    {
+      "id": "ch:ai:ch1",
+      "type": "chapter",
+      "label": "What 'Learning From Data' Means",
+      "title": "1. What 'Learning From Data' Means",
+      "book": "AI & Machine Learning",
+      "color": "#3fb6c4",
+      "href": "#/book/ai/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:ai:ch2",
+      "type": "chapter",
+      "label": "What It Cannot Do (Yet, or Ever)",
+      "title": "2. What It Cannot Do (Yet, or Ever)",
+      "book": "AI & Machine Learning",
+      "color": "#3fb6c4",
+      "href": "#/book/ai/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:ai:ch3",
+      "type": "chapter",
+      "label": "The Human Questions",
+      "title": "3. The Human Questions",
+      "book": "AI & Machine Learning",
+      "color": "#3fb6c4",
+      "href": "#/book/ai/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:ai:ch4",
+      "type": "chapter",
+      "label": "From Notebook to Production: How Real Systems Get Built",
+      "title": "4. From Notebook to Production: How Real Systems Get Built",
+      "book": "AI & Machine Learning",
+      "color": "#3fb6c4",
+      "href": "#/book/ai/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:ai:ch5",
+      "type": "chapter",
+      "label": "The Prediction Machines That Talk: Understanding Generative AI",
+      "title": "5. The Prediction Machines That Talk: Understanding Generative AI",
+      "book": "AI & Machine Learning",
+      "color": "#3fb6c4",
+      "href": "#/book/ai/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:ai:ch6",
+      "type": "chapter",
+      "label": "Building a Career When the Tools Keep Learning",
+      "title": "6. Building a Career When the Tools Keep Learning",
+      "book": "AI & Machine Learning",
+      "color": "#3fb6c4",
+      "href": "#/book/ai/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:cognition",
+      "type": "book",
+      "label": "Cognitive Science",
+      "title": "How the Mind Learns: Attention, Memory, and Decision in a Tired Brain",
+      "subject": "Cognitive science & neuroscience · Attention, memory, decision",
+      "description": "The practical science of your own learning brain — how attention is rationed, how memory is actually built (and why re-reading fails), and how a sleep-deprived mind decides — for people trying to study seriously on top of a full working week.",
+      "color": "#7fb03f",
+      "href": "#/book/cognition",
+      "order": 9,
+      "chapters": 6
+    },
+    {
+      "id": "ch:cognition:ch1",
+      "type": "chapter",
+      "label": "Attention Is a Budget",
+      "title": "1. Attention Is a Budget",
+      "book": "Cognitive Science",
+      "color": "#7fb03f",
+      "href": "#/book/cognition/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:cognition:ch2",
+      "type": "chapter",
+      "label": "How Learning Actually Sticks",
+      "title": "2. How Learning Actually Sticks",
+      "book": "Cognitive Science",
+      "color": "#7fb03f",
+      "href": "#/book/cognition/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:cognition:ch3",
+      "type": "chapter",
+      "label": "The Tired Brain Decides",
+      "title": "3. The Tired Brain Decides",
+      "book": "Cognitive Science",
+      "color": "#7fb03f",
+      "href": "#/book/cognition/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:cognition:ch4",
+      "type": "chapter",
+      "label": "From Novice to Expert: How Skill Is Actually Built",
+      "title": "4. From Novice to Expert: How Skill Is Actually Built",
+      "book": "Cognitive Science",
+      "color": "#7fb03f",
+      "href": "#/book/cognition/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:cognition:ch5",
+      "type": "chapter",
+      "label": "Two Languages, One Brain: The Cognitive Life of the Multilingual",
+      "title": "5. Two Languages, One Brain: The Cognitive Life of the Multilingual",
+      "book": "Cognitive Science",
+      "color": "#7fb03f",
+      "href": "#/book/cognition/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:cognition:ch6",
+      "type": "chapter",
+      "label": "Thinking Together: When Groups Are Smarter, and When They're Dumber",
+      "title": "6. Thinking Together: When Groups Are Smarter, and When They're Dumber",
+      "book": "Cognitive Science",
+      "color": "#7fb03f",
+      "href": "#/book/cognition/ch6",
+      "order": 6
+    },
+    {
+      "id": "book:spirituality",
+      "type": "book",
+      "label": "Wisdom Traditions",
+      "title": "How Should I Live? Wisdom Traditions for the Questions That Remain",
+      "subject": "Spirituality & wisdom traditions · Meaning",
+      "description": "A respectful, non-dogmatic tour of humanity's oldest answers to \"how should I live?\" — Stoic, Buddhist, Hindu, and existentialist — read as practical philosophies for meaning, not as religions to convert to.",
+      "color": "#b866b0",
+      "href": "#/book/spirituality",
+      "order": 10,
+      "chapters": 6
+    },
+    {
+      "id": "ch:spirituality:ch1",
+      "type": "chapter",
+      "label": "The Question That Doesn't Go Away, and the Stoic Answer",
+      "title": "1. The Question That Doesn't Go Away, and the Stoic Answer",
+      "book": "Wisdom Traditions",
+      "color": "#b866b0",
+      "href": "#/book/spirituality/ch1",
+      "order": 1
+    },
+    {
+      "id": "ch:spirituality:ch2",
+      "type": "chapter",
+      "label": "Desire, Suffering, and Letting Go",
+      "title": "2. Desire, Suffering, and Letting Go",
+      "book": "Wisdom Traditions",
+      "color": "#b866b0",
+      "href": "#/book/spirituality/ch2",
+      "order": 2
+    },
+    {
+      "id": "ch:spirituality:ch3",
+      "type": "chapter",
+      "label": "Making Meaning Yourself",
+      "title": "3. Making Meaning Yourself",
+      "book": "Wisdom Traditions",
+      "color": "#b866b0",
+      "href": "#/book/spirituality/ch3",
+      "order": 3
+    },
+    {
+      "id": "ch:spirituality:ch4",
+      "type": "chapter",
+      "label": "Practice: What the Traditions Ask You to Actually Do",
+      "title": "4. Practice: What the Traditions Ask You to Actually Do",
+      "book": "Wisdom Traditions",
+      "color": "#b866b0",
+      "href": "#/book/spirituality/ch4",
+      "order": 4
+    },
+    {
+      "id": "ch:spirituality:ch5",
+      "type": "chapter",
+      "label": "Doubt: Faith, Reason, and the Honest Middle",
+      "title": "5. Doubt: Faith, Reason, and the Honest Middle",
+      "book": "Wisdom Traditions",
+      "color": "#b866b0",
+      "href": "#/book/spirituality/ch5",
+      "order": 5
+    },
+    {
+      "id": "ch:spirituality:ch6",
+      "type": "chapter",
+      "label": "Your Own Credo: Assembling a Philosophy You Can Live",
+      "title": "6. Your Own Credo: Assembling a Philosophy You Can Live",
+      "book": "Wisdom Traditions",
+      "color": "#b866b0",
+      "href": "#/book/spirituality/ch6",
+      "order": 6
+    },
+    {
+      "id": "theme:identity",
+      "type": "theme",
+      "label": "Identity & the Self",
+      "title": "Identity & the Self",
+      "color": "#d8d2c4",
+      "books": [
+        "Psychology",
+        "Sociology",
+        "Anthropology",
+        "Wisdom Traditions",
+        "Philosophy"
+      ],
+      "hrefs": [
+        {
+          "label": "Psychology",
+          "href": "#/book/psychology"
+        },
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        },
+        {
+          "label": "Anthropology",
+          "href": "#/book/anthropology"
+        },
+        {
+          "label": "Wisdom Traditions",
+          "href": "#/book/spirituality"
+        },
+        {
+          "label": "Philosophy",
+          "href": "#/book/philosophy"
+        }
+      ]
+    },
+    {
+      "id": "theme:power",
+      "type": "theme",
+      "label": "Power & Authority",
+      "title": "Power & Authority",
+      "color": "#d8d2c4",
+      "books": [
+        "Politics & Law",
+        "Sociology",
+        "History",
+        "Economics"
+      ],
+      "hrefs": [
+        {
+          "label": "Politics & Law",
+          "href": "#/book/politics"
+        },
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        },
+        {
+          "label": "History",
+          "href": "#/book/history"
+        },
+        {
+          "label": "Economics",
+          "href": "#/book/economics"
+        }
+      ]
+    },
+    {
+      "id": "theme:evidence",
+      "type": "theme",
+      "label": "Evidence & Uncertainty",
+      "title": "Evidence & Uncertainty",
+      "color": "#d8d2c4",
+      "books": [
+        "Philosophy",
+        "Cognitive Science",
+        "AI & Machine Learning",
+        "History"
+      ],
+      "hrefs": [
+        {
+          "label": "Philosophy",
+          "href": "#/book/philosophy"
+        },
+        {
+          "label": "Cognitive Science",
+          "href": "#/book/cognition"
+        },
+        {
+          "label": "AI & Machine Learning",
+          "href": "#/book/ai"
+        },
+        {
+          "label": "History",
+          "href": "#/book/history"
+        }
+      ]
+    },
+    {
+      "id": "theme:culture",
+      "type": "theme",
+      "label": "Culture & Difference",
+      "title": "Culture & Difference",
+      "color": "#d8d2c4",
+      "books": [
+        "Anthropology",
+        "Sociology",
+        "History",
+        "Wisdom Traditions"
+      ],
+      "hrefs": [
+        {
+          "label": "Anthropology",
+          "href": "#/book/anthropology"
+        },
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        },
+        {
+          "label": "History",
+          "href": "#/book/history"
+        },
+        {
+          "label": "Wisdom Traditions",
+          "href": "#/book/spirituality"
+        }
+      ]
+    },
+    {
+      "id": "theme:work",
+      "type": "theme",
+      "label": "Work & Dignity",
+      "title": "Work & Dignity",
+      "color": "#d8d2c4",
+      "books": [
+        "Sociology",
+        "Economics",
+        "AI & Machine Learning",
+        "Politics & Law"
+      ],
+      "hrefs": [
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        },
+        {
+          "label": "Economics",
+          "href": "#/book/economics"
+        },
+        {
+          "label": "AI & Machine Learning",
+          "href": "#/book/ai"
+        },
+        {
+          "label": "Politics & Law",
+          "href": "#/book/politics"
+        }
+      ]
+    },
+    {
+      "id": "theme:family",
+      "type": "theme",
+      "label": "Family & Expectation",
+      "title": "Family & Expectation",
+      "color": "#d8d2c4",
+      "books": [
+        "Sociology",
+        "Psychology",
+        "Philosophy",
+        "Wisdom Traditions"
+      ],
+      "hrefs": [
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        },
+        {
+          "label": "Psychology",
+          "href": "#/book/psychology"
+        },
+        {
+          "label": "Philosophy",
+          "href": "#/book/philosophy"
+        },
+        {
+          "label": "Wisdom Traditions",
+          "href": "#/book/spirituality"
+        }
+      ]
+    },
+    {
+      "id": "theme:money",
+      "type": "theme",
+      "label": "Money & Scarcity",
+      "title": "Money & Scarcity",
+      "color": "#d8d2c4",
+      "books": [
+        "Economics",
+        "Psychology",
+        "Politics & Law",
+        "Sociology"
+      ],
+      "hrefs": [
+        {
+          "label": "Economics",
+          "href": "#/book/economics"
+        },
+        {
+          "label": "Psychology",
+          "href": "#/book/psychology"
+        },
+        {
+          "label": "Politics & Law",
+          "href": "#/book/politics"
+        },
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        }
+      ]
+    },
+    {
+      "id": "theme:learning",
+      "type": "theme",
+      "label": "Learning & Memory",
+      "title": "Learning & Memory",
+      "color": "#d8d2c4",
+      "books": [
+        "Cognitive Science",
+        "AI & Machine Learning",
+        "History",
+        "Philosophy"
+      ],
+      "hrefs": [
+        {
+          "label": "Cognitive Science",
+          "href": "#/book/cognition"
+        },
+        {
+          "label": "AI & Machine Learning",
+          "href": "#/book/ai"
+        },
+        {
+          "label": "History",
+          "href": "#/book/history"
+        },
+        {
+          "label": "Philosophy",
+          "href": "#/book/philosophy"
+        }
+      ]
+    },
+    {
+      "id": "theme:meaning",
+      "type": "theme",
+      "label": "Meaning & Mortality",
+      "title": "Meaning & Mortality",
+      "color": "#d8d2c4",
+      "books": [
+        "Wisdom Traditions",
+        "Philosophy",
+        "Psychology"
+      ],
+      "hrefs": [
+        {
+          "label": "Wisdom Traditions",
+          "href": "#/book/spirituality"
+        },
+        {
+          "label": "Philosophy",
+          "href": "#/book/philosophy"
+        },
+        {
+          "label": "Psychology",
+          "href": "#/book/psychology"
+        }
+      ]
+    },
+    {
+      "id": "theme:machines",
+      "type": "theme",
+      "label": "Machines & Automation",
+      "title": "Machines & Automation",
+      "color": "#d8d2c4",
+      "books": [
+        "AI & Machine Learning",
+        "Economics",
+        "Cognitive Science",
+        "Politics & Law"
+      ],
+      "hrefs": [
+        {
+          "label": "AI & Machine Learning",
+          "href": "#/book/ai"
+        },
+        {
+          "label": "Economics",
+          "href": "#/book/economics"
+        },
+        {
+          "label": "Cognitive Science",
+          "href": "#/book/cognition"
+        },
+        {
+          "label": "Politics & Law",
+          "href": "#/book/politics"
+        }
+      ]
+    },
+    {
+      "id": "theme:migration",
+      "type": "theme",
+      "label": "Migration & Belonging",
+      "title": "Migration & Belonging",
+      "color": "#d8d2c4",
+      "books": [
+        "Sociology",
+        "Anthropology",
+        "History",
+        "Economics",
+        "Politics & Law"
+      ],
+      "hrefs": [
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        },
+        {
+          "label": "Anthropology",
+          "href": "#/book/anthropology"
+        },
+        {
+          "label": "History",
+          "href": "#/book/history"
+        },
+        {
+          "label": "Economics",
+          "href": "#/book/economics"
+        },
+        {
+          "label": "Politics & Law",
+          "href": "#/book/politics"
+        }
+      ]
+    },
+    {
+      "id": "theme:language",
+      "type": "theme",
+      "label": "Language & Meaning",
+      "title": "Language & Meaning",
+      "color": "#d8d2c4",
+      "books": [
+        "Anthropology",
+        "Cognitive Science",
+        "Politics & Law",
+        "AI & Machine Learning"
+      ],
+      "hrefs": [
+        {
+          "label": "Anthropology",
+          "href": "#/book/anthropology"
+        },
+        {
+          "label": "Cognitive Science",
+          "href": "#/book/cognition"
+        },
+        {
+          "label": "Politics & Law",
+          "href": "#/book/politics"
+        },
+        {
+          "label": "AI & Machine Learning",
+          "href": "#/book/ai"
+        }
+      ]
+    },
+    {
+      "id": "theme:justice",
+      "type": "theme",
+      "label": "Ethics & Justice",
+      "title": "Ethics & Justice",
+      "color": "#d8d2c4",
+      "books": [
+        "Philosophy",
+        "Politics & Law",
+        "Wisdom Traditions",
+        "AI & Machine Learning"
+      ],
+      "hrefs": [
+        {
+          "label": "Philosophy",
+          "href": "#/book/philosophy"
+        },
+        {
+          "label": "Politics & Law",
+          "href": "#/book/politics"
+        },
+        {
+          "label": "Wisdom Traditions",
+          "href": "#/book/spirituality"
+        },
+        {
+          "label": "AI & Machine Learning",
+          "href": "#/book/ai"
+        }
+      ]
+    },
+    {
+      "id": "theme:time",
+      "type": "theme",
+      "label": "Time & Change",
+      "title": "Time & Change",
+      "color": "#d8d2c4",
+      "books": [
+        "History",
+        "Sociology",
+        "Cognitive Science",
+        "Economics"
+      ],
+      "hrefs": [
+        {
+          "label": "History",
+          "href": "#/book/history"
+        },
+        {
+          "label": "Sociology",
+          "href": "#/book/sociology"
+        },
+        {
+          "label": "Cognitive Science",
+          "href": "#/book/cognition"
+        },
+        {
+          "label": "Economics",
+          "href": "#/book/economics"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "book:philosophy",
+      "target": "ch:philosophy:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:philosophy",
+      "target": "ch:philosophy:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:philosophy",
+      "target": "ch:philosophy:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:philosophy",
+      "target": "ch:philosophy:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:philosophy",
+      "target": "ch:philosophy:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:philosophy",
+      "target": "ch:philosophy:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:psychology",
+      "target": "ch:psychology:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:psychology",
+      "target": "ch:psychology:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:psychology",
+      "target": "ch:psychology:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:psychology",
+      "target": "ch:psychology:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:psychology",
+      "target": "ch:psychology:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:psychology",
+      "target": "ch:psychology:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:sociology",
+      "target": "ch:sociology:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:sociology",
+      "target": "ch:sociology:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:sociology",
+      "target": "ch:sociology:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:sociology",
+      "target": "ch:sociology:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:sociology",
+      "target": "ch:sociology:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:sociology",
+      "target": "ch:sociology:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:anthropology",
+      "target": "ch:anthropology:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:anthropology",
+      "target": "ch:anthropology:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:anthropology",
+      "target": "ch:anthropology:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:anthropology",
+      "target": "ch:anthropology:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:anthropology",
+      "target": "ch:anthropology:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:anthropology",
+      "target": "ch:anthropology:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:economics",
+      "target": "ch:economics:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:economics",
+      "target": "ch:economics:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:economics",
+      "target": "ch:economics:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:economics",
+      "target": "ch:economics:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:economics",
+      "target": "ch:economics:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:economics",
+      "target": "ch:economics:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:politics",
+      "target": "ch:politics:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:politics",
+      "target": "ch:politics:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:politics",
+      "target": "ch:politics:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:politics",
+      "target": "ch:politics:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:politics",
+      "target": "ch:politics:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:politics",
+      "target": "ch:politics:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:history",
+      "target": "ch:history:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:history",
+      "target": "ch:history:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:history",
+      "target": "ch:history:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:history",
+      "target": "ch:history:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:history",
+      "target": "ch:history:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:history",
+      "target": "ch:history:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:ai",
+      "target": "ch:ai:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:cognition",
+      "target": "ch:cognition:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:cognition",
+      "target": "ch:cognition:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:cognition",
+      "target": "ch:cognition:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:cognition",
+      "target": "ch:cognition:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:cognition",
+      "target": "ch:cognition:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:cognition",
+      "target": "ch:cognition:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "book:spirituality",
+      "target": "ch:spirituality:ch1",
+      "kind": "contains"
+    },
+    {
+      "source": "book:spirituality",
+      "target": "ch:spirituality:ch2",
+      "kind": "contains"
+    },
+    {
+      "source": "book:spirituality",
+      "target": "ch:spirituality:ch3",
+      "kind": "contains"
+    },
+    {
+      "source": "book:spirituality",
+      "target": "ch:spirituality:ch4",
+      "kind": "contains"
+    },
+    {
+      "source": "book:spirituality",
+      "target": "ch:spirituality:ch5",
+      "kind": "contains"
+    },
+    {
+      "source": "book:spirituality",
+      "target": "ch:spirituality:ch6",
+      "kind": "contains"
+    },
+    {
+      "source": "theme:identity",
+      "target": "book:psychology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:identity",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:identity",
+      "target": "book:anthropology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:identity",
+      "target": "book:spirituality",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:identity",
+      "target": "book:philosophy",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:power",
+      "target": "book:politics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:power",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:power",
+      "target": "book:history",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:power",
+      "target": "book:economics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:evidence",
+      "target": "book:philosophy",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:evidence",
+      "target": "book:cognition",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:evidence",
+      "target": "book:ai",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:evidence",
+      "target": "book:history",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:culture",
+      "target": "book:anthropology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:culture",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:culture",
+      "target": "book:history",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:culture",
+      "target": "book:spirituality",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:work",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:work",
+      "target": "book:economics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:work",
+      "target": "book:ai",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:work",
+      "target": "book:politics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:family",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:family",
+      "target": "book:psychology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:family",
+      "target": "book:philosophy",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:family",
+      "target": "book:spirituality",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:money",
+      "target": "book:economics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:money",
+      "target": "book:psychology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:money",
+      "target": "book:politics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:money",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:learning",
+      "target": "book:cognition",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:learning",
+      "target": "book:ai",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:learning",
+      "target": "book:history",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:learning",
+      "target": "book:philosophy",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:meaning",
+      "target": "book:spirituality",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:meaning",
+      "target": "book:philosophy",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:meaning",
+      "target": "book:psychology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:machines",
+      "target": "book:ai",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:machines",
+      "target": "book:economics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:machines",
+      "target": "book:cognition",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:machines",
+      "target": "book:politics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:migration",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:migration",
+      "target": "book:anthropology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:migration",
+      "target": "book:history",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:migration",
+      "target": "book:economics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:migration",
+      "target": "book:politics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:language",
+      "target": "book:anthropology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:language",
+      "target": "book:cognition",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:language",
+      "target": "book:politics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:language",
+      "target": "book:ai",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:justice",
+      "target": "book:philosophy",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:justice",
+      "target": "book:politics",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:justice",
+      "target": "book:spirituality",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:justice",
+      "target": "book:ai",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:time",
+      "target": "book:history",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:time",
+      "target": "book:sociology",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:time",
+      "target": "book:cognition",
+      "kind": "runs-through"
+    },
+    {
+      "source": "theme:time",
+      "target": "book:economics",
+      "kind": "runs-through"
+    }
+  ]
+}
